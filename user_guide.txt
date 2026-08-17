@@ -1,0 +1,42 @@
+=============================================================
+KLA IMAGE RESTORATION — USER GUIDE
+=============================================================
+
+Welcome to the KLA Image Restoration application! 
+This guide will walk you through how to use the software easily.
+
+-------------------------------------------------------------
+1. STARTING THE APPLICATION
+-------------------------------------------------------------
+1. Open your Command Prompt (cmd).
+2. Type: cd y:\SEMICON_HACKATHON\kla-image-restoration
+3. Type: .venv\Scripts\python app.py
+4. The main application window will open automatically.
+
+-------------------------------------------------------------
+2. HOW TO RESTORE A SINGLE IMAGE
+-------------------------------------------------------------
+1. On the left menu, click on "Single Image Restoration".
+2. Click the large "Upload Image" button at the top to select your degraded/noisy image.
+3. Click "Run Restoration" (the blue button) to process the image.
+4. Once completed, the restored image will appear on your screen alongside the inference time.
+5. Click "Save Output" (the green button) to save the final restored image to your computer.
+
+-------------------------------------------------------------
+3. HOW TO RESTORE A FOLDER OF IMAGES (BATCH)
+-------------------------------------------------------------
+1. On the left menu, click on "Batch Restoration".
+2. Select the input folder containing all your noisy images.
+3. Select an output folder where you want the restored images to be saved.
+4. Click "Run Batch Inference". The progress bar will show the status.
+
+-------------------------------------------------------------
+4. USING DEMO MODE
+-------------------------------------------------------------
+1. On the left menu, click on "Demo Mode".
+2. Click "Load Image" to pick a degraded image.
+3. Click "Run Restoration".
+4. This mode visually compares the Input, a simple Bicubic baseline, the AI Restoration, and the Ground Truth (if available) so you can clearly see the improvement!
+5. You can also save the output directly from Demo Mode.
+
+Thank you for using the KLA Image Restoration software!

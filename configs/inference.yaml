@@ -1,0 +1,23 @@
+# Inference Configuration
+
+model:
+  in_channels: 1
+  out_channels: 1
+  base_channels: 32
+  enc_blocks: [2, 2, 4]
+  dec_blocks: [2, 2]
+  refinement_blocks: 2
+  sr_scale: 2
+  use_noise_branch: true
+
+inference:
+  weights: "weights/best_model.pt"
+  device: "auto"  # auto, cuda, cpu
+  amp: true
+  tta: false  # Test-time augmentation
+  tta_mode: "fast"  # fast (2 augments) or quality (8 augments)
+
+normalization:
+  method: "percentile"
+  percentile_low: 0.5
+  percentile_high: 99.5

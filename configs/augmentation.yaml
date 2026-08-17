@@ -1,0 +1,25 @@
+# Augmentation Configuration
+
+geometric:
+  hflip: true
+  vflip: true
+  rotate90: true
+
+intensity:
+  jitter: 0.02  # ±2% intensity variation
+
+noise:
+  # Additional noise augmentation to LR during training
+  sigma_range: null  # Set to [0.001, 0.01] to enable
+
+speckle:
+  # Speckle noise augmentation for degradation simulation
+  enabled: false
+  variance_range: [0.01, 0.1]
+
+degradation:
+  # Synthetic degradation for self-supervised consistency
+  gaussian_prob: 0.3
+  gaussian_sigma_range: [0.01, 0.05]
+  speckle_prob: 0.5
+  speckle_variance_range: [0.01, 0.1]

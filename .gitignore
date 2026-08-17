@@ -1,0 +1,41 @@
+# KLA Image Restoration
+
+## Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+## Virtual environments
+.venv/
+venv/
+env/
+
+## IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Data (do not commit raw data)
+data/raw/
+*.npy
+
+## Weights (use Git LFS or external download)
+weights/*.pt
+!weights/.gitkeep
+
+## Logs
+*.log
+runs/
+
+## Temporary
+scratch/
+temp/
+
+## Training Results and Checkpoints
+results/

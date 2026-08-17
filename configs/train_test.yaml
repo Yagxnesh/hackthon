@@ -1,0 +1,44 @@
+model:
+  in_channels: 1
+  out_channels: 1
+  base_channels: 32
+  enc_blocks:
+  - 2
+  - 2
+  - 4
+  dec_blocks:
+  - 2
+  - 2
+  refinement_blocks: 2
+  sr_scale: 2
+  use_noise_branch: true
+  drop_path_rate: 0.0
+data:
+  train_dir: data/raw/train
+  val_dir: data/raw/val_id
+  val_ood_dir: data/raw/val_ood
+  normalization: percentile
+  percentile_low: 0.5
+  percentile_high: 99.5
+  patch_size: null
+  intensity_jitter: 0.02
+training:
+  epochs: 36
+  batch_size: 8
+  lr: 0.001
+  weight_decay: 0.0001
+  warmup_epochs: 5
+  amp: true
+  gradient_clip: 1.0
+  num_workers: 4
+  gradient_clip_norm: 1.0
+  resume_checkpoint: results/final_training_gpu/recovery/epoch_0035_recovery.pt
+  log_interval: 1
+loss:
+  charbonnier_weight: 1.0
+  ssim_weight: 0.1
+  gradient_weight: 0.05
+  frequency_weight: 0.05
+  consistency_weight: 0.0
+  charbonnier_eps: 0.001
+output_dir: results/final_training_gpu

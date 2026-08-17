@@ -1,0 +1,45 @@
+{
+  "train": {
+    "num_files": 12805,
+    "extensions": {
+      "": 4,
+      ".npy": 12800,
+      ".ds_store": 1
+    },
+    "folder_structure": [
+      "train",
+      "train\\GT",
+      "train\\NoisyLR",
+      "__MACOSX",
+      "__MACOSX\\train",
+      "__MACOSX\\train\\GT",
+      "__MACOSX\\train\\NoisyLR"
+    ],
+    "sample_files": [
+      "train\\.DS_Store",
+      "train\\GT\\000000.npy",
+      "train\\GT\\000001.npy",
+      "train\\GT\\000002.npy",
+      "train\\GT\\000003.npy"
+    ]
+  },
+  "test": {
+    "num_files": 801,
+    "extensions": {
+      ".npy": 800,
+      "": 1
+    },
+    "folder_structure": [
+      "NoisyLR",
+      "__MACOSX",
+      "__MACOSX\\NoisyLR"
+    ],
+    "sample_files": [
+      "NoisyLR\\000000.npy",
+      "NoisyLR\\000001.npy",
+      "NoisyLR\\000002.npy",
+      "NoisyLR\\000003.npy",
+      "NoisyLR\\000004.npy"
+    ]
+  }
+}
